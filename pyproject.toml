@@ -1,0 +1,13 @@
+[project]
+name = "doc-antifraude"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "azure-ai-documentintelligence>=1.0.2",
+    "azure-core>=1.35.1",
+    "azure-storage-blob>=12.26.0",
+    "python-dotenv>=1.1.1",
+    "streamlit>=1.49.1",
+]
